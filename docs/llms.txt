@@ -4,7 +4,7 @@
 
 - Site: https://fevziegeyurtsevenler.github.io/turkce-siber-guvenlik-kaynaklari
 - Repo: https://github.com/fevziegeyurtsevenler/turkce-siber-guvenlik-kaynaklari
-- Kaynak sayısı: 105 | Kategori: 10
+- Kaynak sayısı: 106 | Kategori: 10
 
 ## Kategoriler
 - 🚀 Başlangıç & Eğitim (17 kaynak)
@@ -12,7 +12,7 @@
 - 🌐 Ağ & Sistem Güvenliği (11 kaynak)
 - 🛡️ Savunma — Blue Team & SOC (16 kaynak)
 - 🔬 Adli Bilişim & Zararlı Analizi (7 kaynak)
-- 🤖 Yapay Zekâ Güvenliği (3 kaynak)
+- 🤖 Yapay Zekâ Güvenliği (4 kaynak)
 - 🚩 CTF & Pratik (10 kaynak)
 - 📺 YouTube, Blog & Podcast (11 kaynak)
 - 🏛️ Kurumlar, Topluluklar & Kariyer (9 kaynak)
